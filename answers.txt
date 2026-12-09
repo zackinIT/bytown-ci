@@ -1,0 +1,3 @@
+Q1: The package job needs all test jobs to pass before it runs. If a test fails, the package job is skipped to avoid wasting resources and building broken code.
+Q2: Continuous delivery prepares the application for release but requires human approval, while Continuous deployment automatically releases it after all checks pass.
+Q3: Jenkins runs on a company's own server, while GitHub Actions is managed by GitHub in our setup. A company might choose jenkins because it already uses it or wants to keep its infrastructure private
